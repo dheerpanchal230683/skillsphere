@@ -1,0 +1,6 @@
+{
+  "name": "SkillSphere",
+  "description": "AI-Powered Student Skill Exchange Platform. Showcase skills to teach, request learning partners, generate roadmaps, and plan sessions with intelligent matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

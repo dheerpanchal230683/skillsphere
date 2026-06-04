@@ -1,0 +1,177 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "name": "Aarav Sharma",
+      "email": "aarav@college.edu",
+      "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "college": "Indian Institute of Technology, Bombay",
+      "branch": "Computer Science",
+      "year": "3rd Year",
+      "bio": "Passionate Full-Stack Developer specializing in React, Next.js, and Node.js. Always eager to build beautiful user interfaces. Looking to learn professional UI/UX Design to perfect my frontend projects!",
+      "profilePhoto": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&q=80&w=200",
+      "skillsToTeach": [
+        "React.js",
+        "Node.js",
+        "Java",
+        "REST APIs",
+        "Tailwind CSS"
+      ],
+      "skillsToLearn": [
+        "UI/UX Design",
+        "Figma",
+        "Video Editing",
+        "Content Writing"
+      ],
+      "availability": "Weekends and Weekday Evenings (after 6 PM)",
+      "github": "github.com/aaravdev",
+      "linkedin": "linkedin.com/in/aaravsharma",
+      "rating": 4.9,
+      "totalSessions": 14,
+      "badges": [
+        "First Mentor",
+        "Knowledge Champion",
+        "Top Teacher"
+      ],
+      "bookmarkedUsers": [],
+      "createdAt": "2026-01-15T08:30:00.000Z"
+    },
+    {
+      "id": "user-2",
+      "name": "Ananya Iyer",
+      "email": "ananya@college.edu",
+      "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "college": "Indian Institute of Technology, Bombay",
+      "branch": "Design & Creative Arts",
+      "year": "2nd Year",
+      "bio": "UI/UX Designer who loves crafting pristine wireframes, interactive prototypes, and vibrant color palettes in Figma. I want to learn React to bring my designs to life dynamically in HTML/CSS/JS!",
+      "profilePhoto": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200",
+      "skillsToTeach": [
+        "UI/UX Design",
+        "Figma",
+        "Illustrator",
+        "Typography",
+        "Prototyping"
+      ],
+      "skillsToLearn": [
+        "React.js",
+        "Tailwind CSS",
+        "Git & GitHub"
+      ],
+      "availability": "Tuesday, Thursday afternoon & Saturdays",
+      "github": "github.com/ananyadesigns",
+      "linkedin": "linkedin.com/in/ananyaiyer",
+      "rating": 4.8,
+      "totalSessions": 8,
+      "badges": [
+        "First Learner",
+        "Skill Master"
+      ],
+      "bookmarkedUsers": [],
+      "createdAt": "2026-02-10T10:00:00.000Z"
+    },
+    {
+      "id": "user-1780566724924",
+      "name": "Dheer ",
+      "email": "dheerpanchal230683@acropolis.in",
+      "passwordHash": "35d658a792335620a0d155d73036b5c38d59e7c5663d9683b885c6f65953860f",
+      "college": "Indian Institute of Technology, Bombay",
+      "branch": "Computer Science",
+      "year": "3rd Year",
+      "bio": "Enthusiastic learner looking to share my knowledge and gain practical skills.",
+      "profilePhoto": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=200",
+      "skillsToTeach": [
+        "React.js",
+        "Tailwind CSS"
+      ],
+      "skillsToLearn": [
+        "UI/UX Design",
+        "Figma"
+      ],
+      "availability": "Weekends",
+      "badges": [
+        "First Learner"
+      ],
+      "rating": 5,
+      "totalSessions": 0,
+      "bookmarkedUsers": [],
+      "createdAt": "2026-06-04T09:52:04.924Z"
+    },
+    {
+      "id": "user-1780566838287",
+      "name": "hariom",
+      "email": "hariompatidar1918@gmail.com",
+      "passwordHash": "a57b8bd59cbd05fdc8e0a56491daf3fa0e02e895c1110c5d2f067c9d9ad87183",
+      "college": "Indian Institute of Technology, Bombay",
+      "branch": "Computer Science",
+      "year": "3rd Year",
+      "bio": "Figma",
+      "profilePhoto": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=200",
+      "skillsToTeach": [
+        "React.js",
+        "Tailwind CSS"
+      ],
+      "skillsToLearn": [
+        "UI/UX Design",
+        "Figma"
+      ],
+      "availability": "Weekends",
+      "badges": [
+        "First Learner"
+      ],
+      "rating": 5,
+      "totalSessions": 0,
+      "bookmarkedUsers": [],
+      "createdAt": "2026-06-04T09:53:58.287Z"
+    }
+  ],
+  "requests": [
+    {
+      "id": "req-1780566920947",
+      "senderId": "user-1780566838287",
+      "receiverId": "user-1780566724924",
+      "teachSkill": "React.js",
+      "learnSkill": "Tailwind CSS",
+      "notes": "sdfvgbhjnmk",
+      "status": "pending",
+      "createdAt": "2026-06-04T09:55:20.947Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "sess-1780566896172",
+      "teacherId": "user-1780566838287",
+      "learnerId": "user-1",
+      "topic": "react",
+      "date": "0006-09-25",
+      "time": "00:00",
+      "duration": "60 mins",
+      "locationType": "online",
+      "meetingLink": "https://meet.google.com/xq3-rjq5-bhg",
+      "notes": "i want cefdsfghbjnm",
+      "status": "scheduled",
+      "aiAgenda": {
+        "agenda": [
+          "0-10 mins: Welcome & Introductions - Briefly introduce yourselves and share your current level of experience and primary interests in React.",
+          "10-25 mins: Core React Concepts & Best Practices Exchange - Discuss fundamental React concepts (e.g., components, props, state, hooks) and share personal insights or best practices for their effective use.",
+          "25-35 mins: Project Experiences & Problem Solving - Share experiences from past React projects, discuss common challenges encountered, and exchange strategies for debugging and optimizing React applications.",
+          "35-40 mins: Q&A, Resources & Next Steps - Open floor for specific questions, recommend valuable React learning resources, and outline potential future session topics."
+        ],
+        "objectives": [
+          "By the end of the session, the peer student will be able to articulate at least three core React concepts (e.g., components, props, state, hooks) and their practical application.",
+          "The peer student will identify and discuss at least two common React development challenges and potential solutions shared during the session.",
+          "The peer student will be able to describe at least one best practice or pattern for React component design or state management."
+        ],
+        "checklist": [
+          "Come prepared to discuss your current understanding and experience with React.",
+          "Have any specific React-related questions or challenges you'd like to address ready.",
+          "Optionally, have a small React code snippet or project you've worked on to reference for discussion."
+        ]
+      },
+      "createdAt": "2026-06-04T09:54:56.172Z"
+    }
+  ],
+  "reviews": [],
+  "posts": [],
+  "feedResponses": []
+}
